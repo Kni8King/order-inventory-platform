@@ -1,1 +1,1 @@
-# Order Inventory Platform - A
+# Order Inventory Platform
